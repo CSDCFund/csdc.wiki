@@ -37,8 +37,8 @@ POST
  | 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
  | --- | :---: | :---: | --- | --- | --- |
  | tokenId |  string(10) | 是 | 需要交易的代币 | - | “USDT” |
- | source | hexstring(32) | 是 | 云链节点在交易所中用户ID | - | 1b37b6204da1a1f9917d8c9839aaae6171334909 |
- | target |  hexstring(32) | 是 | 用户在交易所中用户ID | - | 1b37b6204da1a1f9917d8c9839aaae6171334909 |
+ | source | hexstring(32) | 是 | 云链节点在交易所中用户ID | - | 由交易所确定 |
+ | target |  hexstring(32) | 是 | 用户在交易所中用户ID | - | 根据交易所确定 |
  | amount |  number | 是 | 需要转移的代币总量 | - | 12.37 |
  | nonce |  Number | 是 | 交易序列号，用于防止重放攻击 | - | 123 |
  | sign |  hexstring(32) | 是 | 需要转移的代币总量 | - | 12.37 |
